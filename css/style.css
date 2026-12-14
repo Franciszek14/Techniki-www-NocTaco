@@ -1,0 +1,640 @@
+/* NocTaco - style.css */
+
+
+/* 1. Podstawy */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: black;
+  background-color: floralwhite;
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* stopka zawsze na dole strony */
+main {
+  flex: 1;
+}
+
+h1,
+h2,
+h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 40px;
+}
+
+h2 {
+  font-size: 30px;
+  margin-bottom: 24px;
+}
+
+h3 {
+  font-size: 20px;
+}
+
+a {
+  color: firebrick;
+}
+
+a:hover {
+  color: darkred;
+}
+
+/* obramowanie przy obsłudze klawiaturą */
+a:focus,
+button:focus,
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 3px solid royalblue;
+  outline-offset: 2px;
+}
+
+/* link pomijający nawigację, widoczny po wciśnięciu Tab */
+.skip-link {
+  position: absolute;
+  left: 16px;
+  top: -60px;
+  background-color: black;
+  color: white;
+  padding: 8px 16px;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  top: 16px;
+  color: white;
+}
+
+
+/* 2. Przyciski */
+
+.btn {
+  font-weight: bold;
+  border-radius: 8px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.btn-primary {
+  background-color: firebrick;
+  border-color: firebrick;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: darkred;
+  border-color: darkred;
+  color: white;
+}
+
+
+/* 3. Nagłówek i nawigacja */
+
+.topbar {
+  background-color: black;
+  color: wheat;
+  font-size: 14px;
+  text-align: center;
+  padding: 8px 0;
+}
+
+.topbar a {
+  color: goldenrod;
+}
+
+.site-header {
+  background-color: white;
+  border-bottom: 1px solid gainsboro;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+/* Pasek pod nagłówkiem */
+.site-header::after {
+  content: "";
+  display: block;
+  height: 4px;
+  background-color: firebrick;
+  border-top: 4px solid goldenrod;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: Georgia, serif;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.main-nav {
+  gap: 8px;
+}
+
+.main-nav .nav-link {
+  position: relative;
+  color: black;
+  padding: 8px 12px;
+}
+
+/* Linia pod linkiem po najechaniu */
+.main-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 2px;
+  height: 2px;
+  background-color: firebrick;
+  transform: scaleX(0);
+  transition: transform 0.2s;
+}
+
+.main-nav .nav-link:hover::after,
+.main-nav .nav-link[aria-current="page"]::after {
+  transform: scaleX(1);
+}
+
+
+/* 4. Baner na górze strony głównej */
+
+.hero {
+  background-color: black;
+  color: white;
+  padding: 64px 0;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.hero h1 {
+  font-size: 48px;
+}
+
+.eyebrow {
+  color: goldenrod;
+  font-size: 14px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.hero .lead {
+  color: wheat;
+  margin: 16px 0 24px;
+}
+
+.hero-image {
+  margin: 0;
+}
+
+.hero-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+
+/* 5. Pasek z informacjami */
+
+.facts {
+  background-color: white;
+  border-bottom: 1px solid gainsboro;
+}
+
+.facts-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 24px;
+  padding-bottom: 8px;
+}
+
+.facts-list p {
+  margin: 0;
+  color: dimgray;
+}
+
+.facts-list strong {
+  color: black;
+}
+
+
+/* 6. Sekcje stron */
+
+.section {
+  padding: 64px 0;
+}
+
+.section-alt {
+  background-color: linen;
+}
+
+.page-head {
+  padding: 48px 0 32px;
+}
+
+.lead {
+  max-width: 640px;
+  color: dimgray;
+}
+
+.section-lead {
+  max-width: 640px;
+  color: dimgray;
+  margin-bottom: 24px;
+}
+
+.thanks {
+  text-align: center;
+  padding: 96px 0;
+}
+
+.narrow {
+  max-width: 720px;
+}
+
+/* Nagłówek sekcji z linkiem */
+.section-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.section-head a {
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.section-head a::after {
+  content: " →";
+}
+
+/* Dwie kolumny */
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+
+/* 7. Karty dań */
+
+.dish {
+  border: 1px solid gainsboro;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: white;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.dish:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.dish img {
+  width: 100%;
+  height: auto;
+  background-color: black;
+}
+
+.dish .card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: white;
+  border-top: 1px solid gainsboro;
+}
+
+.price {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.heat {
+  font-size: 14px;
+  color: dimgray;
+  margin-bottom: 0;
+}
+
+
+/* 8. Kroki "jak to działa" */
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.steps p {
+  color: dimgray;
+}
+
+.step-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  margin-bottom: 12px;
+  border-radius: 50%;
+  background-color: firebrick;
+  color: white;
+  font-weight: bold;
+}
+
+
+/* 9. Dzielnice */
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.chips li {
+  background-color: white;
+  border: 1px solid gainsboro;
+  border-radius: 20px;
+  padding: 4px 16px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.chips li:hover {
+  background-color: black;
+  color: white;
+}
+
+
+/* 10. Opinie */
+
+.review {
+  border: 1px solid gainsboro;
+  border-radius: 8px;
+}
+
+.review blockquote {
+  margin: 8px 0 16px;
+}
+
+.who {
+  margin: 0;
+  color: dimgray;
+  font-size: 14px;
+}
+
+
+/* 11. Tabele, listy cen i pytania */
+
+.table {
+  background-color: white;
+}
+
+.table thead th {
+  background-color: black;
+  color: white;
+}
+
+.price-list div {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 8px 0;
+  border-bottom: 1px solid gainsboro;
+}
+
+.price-list dt {
+  font-weight: normal;
+}
+
+.price-list dd {
+  margin: 0;
+  font-weight: bold;
+}
+
+.small-note {
+  color: dimgray;
+  font-size: 14px;
+}
+
+details {
+  border-bottom: 1px solid gainsboro;
+  padding: 16px 0;
+}
+
+summary {
+  font-weight: bold;
+  cursor: pointer;
+}
+
+details p {
+  margin: 8px 0 0;
+  color: dimgray;
+}
+
+
+/* 12. Formularze */
+
+/* Blok formularza */
+.order-fieldset {
+  background-color: white;
+  border: 1px solid gainsboro;
+  border-radius: 8px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.order-fieldset legend {
+  font-family: Georgia, serif;
+  font-size: 22px;
+  font-weight: bold;
+  float: none;
+  width: auto;
+  padding: 0 8px;
+  margin-bottom: 8px;
+}
+
+/* Podtytuł grupy opcji */
+.group-title {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: dimgray;
+  margin: 16px 0 8px;
+}
+
+/* Lista opcji (Bootstrap list-group) */
+.list-group-item {
+  cursor: pointer;
+}
+
+.list-group-item:hover {
+  background-color: linen;
+}
+
+.item-right {
+  white-space: nowrap;
+  font-size: 14px;
+}
+
+.item-sub {
+  margin-left: 24px;
+}
+
+/* Kolor zaznaczonych pól */
+.form-check-input:checked {
+  background-color: firebrick;
+  border-color: firebrick;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: firebrick;
+  box-shadow: 0 0 0 3px rgba(178, 34, 34, 0.25);
+}
+
+/* Panel zamówienia */
+.order-summary {
+  position: sticky;
+  top: 110px;
+  background-color: white;
+  border: 1px solid gainsboro;
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.summary-list {
+  list-style: none;
+  margin: 0 0 24px;
+  padding: 0;
+}
+
+.summary-list li {
+  padding: 8px 0;
+  border-bottom: 1px solid gainsboro;
+  font-size: 15px;
+}
+
+/* Karta z formularzem */
+.form-card {
+  background-color: white;
+  border: 1px solid gainsboro;
+  border-radius: 8px;
+  padding: 24px;
+}
+
+
+/* 13. Stopka */
+
+.site-footer {
+  background-color: black;
+  color: wheat;
+  padding: 48px 0;
+  font-size: 15px;
+}
+
+.site-footer a {
+  color: goldenrod;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+.footer-brand {
+  font-family: Georgia, serif;
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+}
+
+.footer-title {
+  font-weight: bold;
+  color: white;
+  margin-bottom: 8px;
+}
+
+
+/* 14. Responsywność */
+
+@media (max-width: 900px) {
+  .hero-grid,
+  .split {
+    grid-template-columns: 1fr;
+  }
+
+  .order-summary {
+    position: static;
+  }
+
+  .steps {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  h1,
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .hero {
+    padding: 32px 0;
+  }
+
+  .section {
+    padding: 40px 0;
+  }
+
+  .site-header {
+    position: static;
+  }
+
+  .site-header .container {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .main-nav {
+    justify-content: center;
+    gap: 0;
+  }
+
+  .main-nav .nav-link {
+    padding: 8px 10px;
+    font-size: 15px;
+  }
+
+  .main-nav .nav-link::after {
+    left: 10px;
+    right: 10px;
+  }
+
+  .topbar {
+    font-size: 12px;
+  }
+}
