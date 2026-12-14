@@ -52,7 +52,7 @@ Kolory zapisane są nazwami CSS, a rozmiary w pikselach.
 ## Struktura projektu
  
 ```
-NocTacoWWW/
+Techniki-www-NocTaco/
   LICENSE
   README.md
   index.html
