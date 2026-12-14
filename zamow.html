@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Zamów taco z dostawą po Krakowie od 0 zł: wybierz danie, salsę i dodatki, podaj adres.">
+  <title>Zamów – NocTaco</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Przejdź do treści</a>
+
+  <!-- Pasek informacyjny -->
+  <div class="topbar">
+    <div class="container">Kuchnia i dostawa od 18:00 do 2:00, w piątki i soboty do 4:00 · <a href="dostawa.html">Strefy dowozu</a></div>
+  </div>
+
+  <!-- Nagłówek -->
+  <header class="site-header">
+    <nav class="navbar navbar-expand" aria-label="Główna nawigacja">
+      <div class="container">
+        <a class="navbar-brand brand" href="index.html">
+          <span>NocTaco</span>
+        </a>
+        <ul class="navbar-nav flex-row flex-wrap align-items-center main-nav">
+          <li class="nav-item"><a class="nav-link" href="index.html">Start</a></li>
+          <li class="nav-item"><a class="nav-link" href="menu.html">Karta</a></li>
+          <li class="nav-item"><a class="nav-link" href="dostawa.html">Dostawa</a></li>
+          <li class="nav-item"><a class="nav-link" href="opinie.html">Opinie</a></li>
+          <li class="nav-item"><a class="btn btn-primary btn-sm" href="zamow.html">Zamów</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Treść -->
+  <main id="main">
+    <!-- Nagłówek strony -->
+    <section class="page-head" aria-labelledby="z-title">
+      <div class="container">
+        <h1 id="z-title">Zamów</h1>
+        <p class="lead">Wybierz danie, salsę i dodatki, podaj adres, a my dowieziemy zamówienie. Dostawa kosztuje od 0 do 8 zł, zależnie od strefy. Płacisz kurierowi przy odbiorze.</p>
+      </div>
+    </section>
+
+    <section class="section pt-0" aria-label="Formularz zamówienia">
+      <div class="container">
+        <form class="row g-4" action="dziekujemy.html" method="get">
+          <div class="col-lg-8">
+
+            <fieldset class="order-fieldset">
+              <legend>1. Wybierz danie</legend>
+              <p class="group-title">Taco (porcja trzech)</p>
+              <div class="list-group">
+              <label class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-3" for="d1">
+                <span>
+                  <input class="form-check-input me-2" type="radio" name="danie" id="d1" value="al-pastor" checked>
+                  Al pastor
+                </span>
+                <span class="item-right"><strong>34 zł</strong></span>
+              </label>
+              <label class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-3" for="d2">
+                <span>
+                  <input class="form-check-input me-2" type="radio" name="danie" id="d2" value="carnitas">
+                  Carnitas
+                </span>
+                <span class="item-right"><strong>36 zł</strong></span>
+              </label>
+              <label class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-3" for="d3">
+                <span>
+                  <input class="form-check-input me-2" type="radio" name="danie" id="d3" value="ryba">
+                  Ryba z Baja
+                </span>
+                <span class="item-right"><strong>38 zł</strong></span>
+              </label>
+              <label class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-3" for="d4">
+                <span>
+                  <input class="form-check-input me-2" type="radio" name="danie" id="d4" value="frijoles">
+                  Frijoles
+                </span>
+                <span class="item-right"><strong>30 zł</strong></span>
+              </label>
+              <label class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-3" for="d5">
+                <span>
+                  <input class="form-check-input me-2" type="radio" name="danie" id="d5" value="krewetki">
+                  Krewetki chipotle
+                </span>
+                <span class="item-right"><strong>42 zł</strong></span>
+              </label>
+              <label class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-3" for="d6">
+                <span>
+                  <input class="form-check-input me-2" type="radio" name="danie" id="d6" value="hongos">
+                  Hongos
+                </span>
+                <span class="item-right"><strong>33 zł</strong></span>
+              </label>
+              </div>
+              <p class="group-title">Zestawy</p>
+              <div class="list-group">
+              <label class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-3" for="d7">
+                <span>
+                  <input class="form-check-input me-2" type="radio" name="danie" id="d7" value="zestaw-nocny">
+                  Zestaw Nocny<br><small class="text-muted item-sub">3 taco, guacamole z chipsami i napój</small>
+                </span>
+                <span class="item-right"><strong>62 zł</strong></span>
+              </label>
+              <label class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-3" for="d8">
+                <span>
+                  <input class="form-check-input me-2" type="radio" name="danie" id="d8" value="zestaw-dla-dwojga">
+                  Zestaw dla dwojga<br><small class="text-muted item-sub">6 taco, guacamole, chipsy z salsą i 2 napoje</small>
+                </span>
+                <span class="item-right"><strong>119 zł</strong></span>
+              </label>
+              </div>
+              <div class="row g-3 mt-1">
+                <div class="col-sm-8">
+                  <label for="tortilla" class="form-label">Tortilla</label>
+                  <select class="form-select" id="tortilla" name="tortilla">
+                    <option value="kukurydziana">Kukurydziana (bezglutenowa)</option>
+                    <option value="pszenna">Pszenna</option>
+                  </select>
+                </div>
+                <div class="col-sm-4">
+                  <label for="ilosc" class="form-label">Liczba porcji</label>
+                  <input type="number" class="form-control" id="ilosc" name="ilosc" min="1" max="10" value="1">
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset class="order-fieldset">
+              <legend>2. Wybierz salsę</legend>
+              <p class="text-muted">Ostrość w skali od 1 (łagodnie) do 5 (bardzo ostro).</p>
+              <div class="list-group">
+              <label class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-3" for="s1">
+                <span>
+                  <input class="form-check-input me-2" type="radio" name="salsa" id="s1" value="pico-de-gallo">
+                  <strong>Pico de gallo</strong><br><small class="text-muted item-sub">Świeże, pokrojone pomidory, cebula, kolendra i limonka.</small>
+                </span>
+                <span class="item-right">Ostrość 1/5</span>
+              </label>
+              <label class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-3" for="s2">
+                <span>
+                  <input class="form-check-input me-2" type="radio" name="salsa" id="s2" value="salsa-verde" checked>
+                  <strong>Salsa verde</strong><br><small class="text-muted item-sub">Zielone pomidorki tomatillo, kolendra i limonka. Świeża i lekko kwaśna.</small>
+                </span>
+                <span class="item-right">Ostrość 2/5</span>
+              </label>
+              <label class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-3" for="s3">
+                <span>
+                  <input class="form-check-input me-2" type="radio" name="salsa" id="s3" value="salsa-roja">
+                  <strong>Salsa roja</strong><br><small class="text-muted item-sub">Pieczone pomidory, czosnek i papryczki chile de árbol. Wyraźnie pikantna.</small>
+                </span>
+                <span class="item-right">Ostrość 3/5</span>
+              </label>
+              <label class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-3" for="s4">
+                <span>
+                  <input class="form-check-input me-2" type="radio" name="salsa" id="s4" value="salsa-chipotle">
+                  <strong>Salsa chipotle</strong><br><small class="text-muted item-sub">Wędzone papryczki jalapeño (chipotle). Dymna, gęsta i ostra.</small>
+                </span>
+                <span class="item-right">Ostrość 4/5</span>
+              </label>
+              <label class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-3" for="s5">
+                <span>
+                  <input class="form-check-input me-2" type="radio" name="salsa" id="s5" value="habanero-mango">
+                  <strong>Habanero z mango</strong><br><small class="text-muted item-sub">Słodkie mango z jedną z najostrzejszych papryczek. Bardzo ostra.</small>
+                </span>
+                <span class="item-right">Ostrość 5/5</span>
+              </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="order-fieldset">
+              <legend>3. Dodatki (opcjonalnie)</legend>
+              <div class="list-group">
+              <label class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-3" for="p1">
+                <span>
+                  <input class="form-check-input me-2" type="checkbox" name="dodatek" id="p1" value="guacamole">
+                  Guacamole z chipsami
+                </span>
+                <span class="item-right"><strong>18 zł</strong></span>
+              </label>
+              <label class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-3" for="p2">
+                <span>
+                  <input class="form-check-input me-2" type="checkbox" name="dodatek" id="p2" value="elote">
+                  Elote, kukurydza z grilla
+                </span>
+                <span class="item-right"><strong>16 zł</strong></span>
+              </label>
+              <label class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-3" for="p3">
+                <span>
+                  <input class="form-check-input me-2" type="checkbox" name="dodatek" id="p3" value="chipsy">
+                  Chipsy z salsą
+                </span>
+                <span class="item-right"><strong>10 zł</strong></span>
+              </label>
+              <label class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-3" for="p4">
+                <span>
+                  <input class="form-check-input me-2" type="checkbox" name="dodatek" id="p4" value="agua-fresca">
+                  Agua fresca
+                </span>
+                <span class="item-right"><strong>14 zł</strong></span>
+              </label>
+              <label class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-3" for="p5">
+                <span>
+                  <input class="form-check-input me-2" type="checkbox" name="dodatek" id="p5" value="horchata">
+                  Horchata
+                </span>
+                <span class="item-right"><strong>15 zł</strong></span>
+              </label>
+              <label class="list-group-item list-group-item-action d-flex justify-content-between align-items-center gap-3" for="p6">
+                <span>
+                  <input class="form-check-input me-2" type="checkbox" name="dodatek" id="p6" value="piwo">
+                  Piwo z limonką
+                </span>
+                <span class="item-right"><strong>16 zł</strong></span>
+              </label>
+              </div>
+            </fieldset>
+
+            <fieldset class="order-fieldset">
+              <legend>4. Dane do dostawy</legend>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="imie" class="form-label">Imię</label>
+                  <input type="text" class="form-control" id="imie" name="imie" autocomplete="given-name" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="tel" class="form-label">Telefon</label>
+                  <input type="tel" class="form-control" id="tel" name="telefon" autocomplete="tel" required>
+                </div>
+                <div class="col-md-8">
+                  <label for="ulica" class="form-label">Ulica i numer</label>
+                  <input type="text" class="form-control" id="ulica" name="ulica" autocomplete="street-address" required>
+                </div>
+                <div class="col-md-4">
+                  <label for="godz" class="form-label">Godzina dostawy</label>
+                  <select class="form-select" id="godz" name="godzina"><option value="jak-najszybciej">Jak najszybciej</option><option>20:00</option><option>21:00</option><option>22:00</option><option>23:00</option><option>0:00</option><option>1:00</option><option>2:00</option></select>
+                </div>
+                <div class="col-12">
+                  <label for="strefa" class="form-label">Strefa dostawy (<a href="dostawa.html">sprawdź swoją dzielnicę</a>)</label>
+                  <select class="form-select" id="strefa" name="strefa">
+                    <option value="1">Strefa 1: Stare Miasto, Kazimierz, Podgórze, Krowodrza (gratis)</option>
+                    <option value="2">Strefa 2: Nowa Huta, Prądnik, Bieżanów, Prokocim (4 zł)</option>
+                    <option value="3">Strefa 3: obrzeża miasta (8 zł)</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label for="uwagi" class="form-label">Uwagi dla kuriera (opcjonalnie)</label>
+                  <input type="text" class="form-control" id="uwagi" name="uwagi" placeholder="np. kod do domofonu">
+                </div>
+              </div>
+            </fieldset>
+
+          </div>
+
+          <aside class="col-lg-4">
+            <div class="order-summary">
+              <h2 class="h5">Twoje zamówienie</h2>
+              <ul class="summary-list">
+                <li>Dostawa: <strong>0, 4 lub 8 zł</strong></li>
+                <li>Płatność: przy odbiorze</li>
+                <li>Czas dostawy: zwykle 45–60 min</li>
+                <li>Kuchnia: 18:00–2:00 (pt–sob do 4:00)</li>
+              </ul>
+              <button type="submit" class="btn btn-primary btn-lg w-100">Złóż zamówienie</button>
+              <p class="small-note">Po złożeniu zamówienia kurier zadzwoni przed dostawą.</p>
+            </div>
+          </aside>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Stopka -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <p class="footer-brand">NocTaco</p>
+          <p>Taco i meksykańska kuchnia na późny wieczór, z dostawą po całym Krakowie.</p>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <p class="footer-title">Godziny</p>
+          <p>Pon–czw: 18:00–2:00<br>Pt–sob: 18:00–4:00<br>Niedziela: 18:00–1:00</p>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <p class="footer-title">Kontakt</p>
+          <p>ul. Przykładowa 12, 30-001 Kraków<br><a href="tel:+48000000000">+48 000 000 000</a><br><a href="mailto:kontakt@noctaco.example">kontakt@noctaco.example</a></p>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <p class="footer-title">Strony</p>
+          <p><a href="menu.html">Karta</a><br><a href="zamow.html">Zamów</a><br><a href="dostawa.html">Dostawa</a><br><a href="opinie.html">Opinie</a></p>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
