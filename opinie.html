@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Opinie gości NocTaco i możliwość dodania własnej oceny.">
+  <title>Opinie – NocTaco</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Przejdź do treści</a>
+
+  <!-- Pasek informacyjny -->
+  <div class="topbar">
+    <div class="container">Kuchnia i dostawa od 18:00 do 2:00, w piątki i soboty do 4:00 · <a href="dostawa.html">Strefy dowozu</a></div>
+  </div>
+
+  <!-- Nagłówek -->
+  <header class="site-header">
+    <nav class="navbar navbar-expand" aria-label="Główna nawigacja">
+      <div class="container">
+        <a class="navbar-brand brand" href="index.html">
+          <span>NocTaco</span>
+        </a>
+        <ul class="navbar-nav flex-row flex-wrap align-items-center main-nav">
+          <li class="nav-item"><a class="nav-link" href="index.html">Start</a></li>
+          <li class="nav-item"><a class="nav-link" href="menu.html">Karta</a></li>
+          <li class="nav-item"><a class="nav-link" href="dostawa.html">Dostawa</a></li>
+          <li class="nav-item"><a class="nav-link" aria-current="page" href="opinie.html">Opinie</a></li>
+          <li class="nav-item"><a class="btn btn-primary btn-sm" href="zamow.html">Zamów</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Treść -->
+  <main id="main">
+    <!-- Nagłówek strony -->
+    <section class="page-head" aria-labelledby="o-title">
+      <div class="container">
+        <h1 id="o-title">Opinie</h1>
+        <p class="lead">Zobacz, co piszą nasi goście, albo dodaj własną opinię.</p>
+      </div>
+    </section>
+
+    <!-- Lista opinii -->
+    <section class="section section-alt" aria-labelledby="list-title">
+      <div class="container">
+        <h2 id="list-title">Najnowsze opinie</h2>
+        <p class="small-note">Opinie na tej stronie są przykładowe i zostały wymyślone na potrzeby projektu.</p>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <article class="card review h-100">
+              <div class="card-body">
+                <blockquote>„Wreszcie coś na Bieżanowie, co działa po północy. Taco dojechało ciepłe, a kurier zadzwonił z ulicy."</blockquote>
+                <p class="who"><strong>Kasia</strong>, Bieżanów<br><small>2 grudnia 2026</small></p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card review h-100">
+              <div class="card-body">
+                <blockquote>„Carnitas na poziomie. Salsa roja naprawdę ostra, więc uważajcie. Zamówienie o 1:30 i bez problemu."</blockquote>
+                <p class="who"><strong>Michał</strong>, Nowa Huta<br><small>28 listopada 2026</small></p>
+              </div>
+            </article>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <article class="card review h-100">
+              <div class="card-body">
+                <blockquote>„Dostawa 40 minut, trochę dłużej w piątek. Jedzenie świetne, a salsy dobrze opisane, więc wiadomo, co wybrać."</blockquote>
+                <p class="who"><strong>Ola</strong>, Prądnik Czerwony<br><small>24 listopada 2026</small></p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formularz opinii -->
+    <section class="section" aria-labelledby="form-title">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-4">
+            <h2 id="form-title">Dodaj opinię</h2>
+            <p class="text-muted">Napisz, co Ci smakowało i co możemy poprawić.</p>
+          </div>
+          <div class="col-lg-8">
+            <form class="form-card" action="opinie.html" method="get">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="oImie" class="form-label">Imię</label>
+                  <input type="text" class="form-control" id="oImie" name="imie" required>
+                </div>
+                <div class="col-md-6">
+                  <label for="oDz" class="form-label">Dzielnica</label>
+                  <input type="text" class="form-control" id="oDz" name="dzielnica">
+                </div>
+                <div class="col-12">
+                  <label for="oTresc" class="form-label">Twoja opinia</label>
+                  <textarea class="form-control" id="oTresc" name="opinia" rows="5" required></textarea>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-primary">Opublikuj opinię</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Stopka -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <p class="footer-brand">NocTaco</p>
+          <p>Taco i meksykańska kuchnia na późny wieczór, z dostawą po całym Krakowie.</p>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <p class="footer-title">Godziny</p>
+          <p>Pon–czw: 18:00–2:00<br>Pt–sob: 18:00–4:00<br>Niedziela: 18:00–1:00</p>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <p class="footer-title">Kontakt</p>
+          <p>ul. Przykładowa 12, 30-001 Kraków<br><a href="tel:+48000000000">+48 000 000 000</a><br><a href="mailto:kontakt@noctaco.example">kontakt@noctaco.example</a></p>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <p class="footer-title">Strony</p>
+          <p><a href="menu.html">Karta</a><br><a href="zamow.html">Zamów</a><br><a href="dostawa.html">Dostawa</a><br><a href="opinie.html">Opinie</a></p>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
