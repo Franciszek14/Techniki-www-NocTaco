@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Karta NocTaco: sześć rodzajów taco, zestawy na późny wieczór, salsy z opisem i skalą ostrości, przekąski i napoje.">
+  <title>Karta – NocTaco</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Przejdź do treści</a>
+
+  <!-- Pasek informacyjny -->
+  <div class="topbar">
+    <div class="container">Kuchnia i dostawa od 18:00 do 2:00, w piątki i soboty do 4:00 · <a href="dostawa.html">Strefy dowozu</a></div>
+  </div>
+
+  <!-- Nagłówek -->
+  <header class="site-header">
+    <nav class="navbar navbar-expand" aria-label="Główna nawigacja">
+      <div class="container">
+        <a class="navbar-brand brand" href="index.html">
+          <span>NocTaco</span>
+        </a>
+        <ul class="navbar-nav flex-row flex-wrap align-items-center main-nav">
+          <li class="nav-item"><a class="nav-link" href="index.html">Start</a></li>
+          <li class="nav-item"><a class="nav-link" aria-current="page" href="menu.html">Karta</a></li>
+          <li class="nav-item"><a class="nav-link" href="dostawa.html">Dostawa</a></li>
+          <li class="nav-item"><a class="nav-link" href="opinie.html">Opinie</a></li>
+          <li class="nav-item"><a class="btn btn-primary btn-sm" href="zamow.html">Zamów</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Treść -->
+  <main id="main">
+    <!-- Nagłówek strony -->
+    <section class="page-head" aria-labelledby="menu-title">
+      <div class="container">
+        <h1 id="menu-title">Karta</h1>
+        <p class="lead">Porcja to trzy małe taco na świeżej tortilli. Ostrość podajemy w skali od 1 do 5, tak samo jak przy salsach poniżej.</p>
+      </div>
+    </section>
+
+    <!-- Lista taco -->
+    <section class="section pt-0" aria-labelledby="taco-title">
+      <div class="container">
+        <h2 id="taco-title">Taco</h2>
+        <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <article class="card dish h-100">
+            <img class="card-img-top" src="images/taco-pastor.png" alt="Trzy taco al pastor na talerzu, z mięsem, ananasem i kolendrą" width="800" height="600" loading="lazy">
+            <div class="card-body">
+              <h3 class="card-title">Al pastor</h3>
+              <p>Marynowana wieprzowina z rożna, grillowany ananas, kolendra i cebula.</p>
+              <p class="heat">Ostrość 2/5, salsa verde</p>
+            </div>
+            <div class="card-footer">
+              <span class="price">34 zł</span>
+              <a class="btn btn-primary btn-sm" href="zamow.html" aria-label="Zamów: Al pastor">Zamów</a>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <article class="card dish h-100">
+            <img class="card-img-top" src="images/taco-carnitas.png" alt="Trzy taco carnitas z szarpaną wieprzowiną" width="800" height="600" loading="lazy">
+            <div class="card-body">
+              <h3 class="card-title">Carnitas</h3>
+              <p>Wieprzowina duszona sześć godzin, marynowana czerwona cebula.</p>
+              <p class="heat">Ostrość 3/5, salsa roja</p>
+            </div>
+            <div class="card-footer">
+              <span class="price">36 zł</span>
+              <a class="btn btn-primary btn-sm" href="zamow.html" aria-label="Zamów: Carnitas">Zamów</a>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <article class="card dish h-100">
+            <img class="card-img-top" src="images/taco-ryba.png" alt="Trzy taco z panierowaną rybą, kapustą i białym sosem" width="800" height="600" loading="lazy">
+            <div class="card-body">
+              <h3 class="card-title">Ryba z Baja</h3>
+              <p>Panierowana ryba, szatkowana kapusta, sos limonkowy, kolendra.</p>
+              <p class="heat">Ostrość 1/5, pico de gallo</p>
+            </div>
+            <div class="card-footer">
+              <span class="price">38 zł</span>
+              <a class="btn btn-primary btn-sm" href="zamow.html" aria-label="Zamów: Ryba z Baja">Zamów</a>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <article class="card dish h-100">
+            <img class="card-img-top" src="images/taco-fasola.png" alt="Trzy wegetariańskie taco z czarną fasolą, kukurydzą i pomidorem" width="800" height="600" loading="lazy">
+            <div class="card-body">
+              <h3 class="card-title">Frijoles <span class="badge text-bg-success">wege</span></h3>
+              <p>Czarna fasola, grillowana kukurydza, pomidor, queso fresco.</p>
+              <p class="heat">Ostrość 1/5, pico de gallo</p>
+            </div>
+            <div class="card-footer">
+              <span class="price">30 zł</span>
+              <a class="btn btn-primary btn-sm" href="zamow.html" aria-label="Zamów: Frijoles">Zamów</a>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <article class="card dish h-100">
+            <img class="card-img-top" src="images/taco-krewetki.png" alt="Trzy taco z krewetkami, awokado i sosem chipotle" width="800" height="600" loading="lazy">
+            <div class="card-body">
+              <h3 class="card-title">Krewetki chipotle</h3>
+              <p>Krewetki na maśle chipotle, awokado, limonka, kolendra.</p>
+              <p class="heat">Ostrość 4/5, salsa chipotle</p>
+            </div>
+            <div class="card-footer">
+              <span class="price">42 zł</span>
+              <a class="btn btn-primary btn-sm" href="zamow.html" aria-label="Zamów: Krewetki chipotle">Zamów</a>
+            </div>
+          </article>
+        </div>
+        <div class="col-md-6 col-lg-4">
+          <article class="card dish h-100">
+            <img class="card-img-top" src="images/taco-grzyby.png" alt="Trzy wegetariańskie taco z podsmażanymi grzybami i ziołami" width="800" height="600" loading="lazy">
+            <div class="card-body">
+              <h3 class="card-title">Hongos <span class="badge text-bg-success">wege</span></h3>
+              <p>Grzyby z czosnkiem i papryczką guajillo, ser, świeże zioła.</p>
+              <p class="heat">Ostrość 3/5, salsa roja</p>
+            </div>
+            <div class="card-footer">
+              <span class="price">33 zł</span>
+              <a class="btn btn-primary btn-sm" href="zamow.html" aria-label="Zamów: Hongos">Zamów</a>
+            </div>
+          </article>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Zestawy -->
+    <section class="section section-alt" aria-labelledby="zestawy-title">
+      <div class="container">
+        <h2 id="zestawy-title">Zestawy na późny wieczór</h2>
+        <div class="row g-4">
+          <div class="col-md-6">
+            <article class="card dish h-100">
+              <img class="card-img-top" src="images/guacamole.png" alt="Miska guacamole z chipsami kukurydzianymi i limonką" width="800" height="600" loading="lazy">
+              <div class="card-body">
+                <h3 class="card-title">Zestaw Nocny</h3>
+                <p>Porcja trzech taco do wyboru, guacamole z chipsami i napój.</p>
+              </div>
+              <div class="card-footer"><span class="price">62 zł</span><a class="btn btn-primary btn-sm" href="zamow.html">Zamów</a></div>
+            </article>
+          </div>
+          <div class="col-md-6">
+            <article class="card dish h-100">
+              <img class="card-img-top" src="images/taco-pastor.png" alt="Talerz z trzema taco al pastor" width="800" height="600" loading="lazy">
+              <div class="card-body">
+                <h3 class="card-title">Zestaw dla dwojga</h3>
+                <p>Dwie porcje taco (sześć sztuk), duże guacamole, chipsy z salsą i dwa napoje.</p>
+              </div>
+              <div class="card-footer"><span class="price">119 zł</span><a class="btn btn-primary btn-sm" href="zamow.html">Zamów</a></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Salsy -->
+    <section class="section" aria-labelledby="salsy-title">
+      <div class="container">
+        <h2 id="salsy-title">Nasze salsy</h2>
+        <p class="section-lead">Salsa to meksykański sos. Każda ma inny smak i inną ostrość (1 to łagodnie, 5 to bardzo ostro). Do każdego taco dobieramy jedną z nich, a przy zamówieniu możesz wybrać inną.</p>
+        <div class="table-responsive">
+          <table class="table">
+            <caption class="visually-hidden">Salsy, ich skład i ostrość</caption>
+            <thead><tr><th scope="col">Salsa</th><th scope="col">Z czego jest</th><th scope="col">Ostrość</th></tr></thead>
+            <tbody>
+            <tr><th scope="row">Pico de gallo</th><td>Świeże, pokrojone pomidory, cebula, kolendra i limonka.</td><td>1/5</td></tr>
+            <tr><th scope="row">Salsa verde</th><td>Zielone pomidorki tomatillo, kolendra i limonka. Świeża i lekko kwaśna.</td><td>2/5</td></tr>
+            <tr><th scope="row">Salsa roja</th><td>Pieczone pomidory, czosnek i papryczki chile de árbol. Wyraźnie pikantna.</td><td>3/5</td></tr>
+            <tr><th scope="row">Salsa chipotle</th><td>Wędzone papryczki jalapeño (chipotle). Dymna, gęsta i ostra.</td><td>4/5</td></tr>
+            <tr><th scope="row">Habanero z mango</th><td>Słodkie mango z jedną z najostrzejszych papryczek. Bardzo ostra.</td><td>5/5</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Przekąski i napoje -->
+    <section class="section section-alt" aria-labelledby="extra-title">
+      <div class="container">
+        <h2 id="extra-title">Przekąski i napoje</h2>
+        <div class="row g-4">
+          <div class="col-md-6">
+            <h3>Przekąski</h3>
+            <dl class="price-list">
+              <div><dt>Guacamole z chipsami</dt><dd>18 zł</dd></div>
+              <div><dt>Elote, kukurydza z grilla</dt><dd>16 zł</dd></div>
+              <div><dt>Chipsy z salsą</dt><dd>10 zł</dd></div>
+            </dl>
+          </div>
+          <div class="col-md-6">
+            <h3>Napoje</h3>
+            <dl class="price-list">
+              <div><dt>Agua fresca (limonka, hibiskus)</dt><dd>14 zł</dd></div>
+              <div><dt>Horchata</dt><dd>15 zł</dd></div>
+              <div><dt>Piwo z limonką</dt><dd>16 zł</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Stopka -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <p class="footer-brand">NocTaco</p>
+          <p>Taco i meksykańska kuchnia na późny wieczór, z dostawą po całym Krakowie.</p>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <p class="footer-title">Godziny</p>
+          <p>Pon–czw: 18:00–2:00<br>Pt–sob: 18:00–4:00<br>Niedziela: 18:00–1:00</p>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <p class="footer-title">Kontakt</p>
+          <p>ul. Przykładowa 12, 30-001 Kraków<br><a href="tel:+48000000000">+48 000 000 000</a><br><a href="mailto:kontakt@noctaco.example">kontakt@noctaco.example</a></p>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <p class="footer-title">Strony</p>
+          <p><a href="menu.html">Karta</a><br><a href="zamow.html">Zamów</a><br><a href="dostawa.html">Dostawa</a><br><a href="opinie.html">Opinie</a></p>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
